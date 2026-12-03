@@ -159,9 +159,9 @@ export default function Footer({ onOpenDatabase }) {
                 <span>Database Console</span>
               </button>
             )}
-            <a href="#privacy" className="hover:text-[#D5C4A1] transition-colors">Privacy Policy</a>
-            <a href="#terms" className="hover:text-[#D5C4A1] transition-colors">Terms of Service</a>
-            <a href="#contact" className="hover:text-[#D5C4A1] transition-colors">Security & Compliance</a>
+            <a href="/privacy-policy" className="hover:text-[#D5C4A1] transition-colors">Privacy Policy</a>
+            <a href="/data-deletion" className="hover:text-[#D5C4A1] transition-colors">Data Deletion</a>
+            <a href="#contact" className="hover:text-[#D5C4A1] transition-colors">Security &amp; Compliance</a>
           </div>
         </div>
       </div>

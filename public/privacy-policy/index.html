@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — AutoPoster | Arham Technologies</title>
+    <meta
+      name="description"
+      content="Privacy Policy for the AutoPoster Meta Graph API application operated by Arham Technologies Ltd (Royal Group), detailing Facebook Page and Instagram Business data handling."
+    />
+    <link rel="canonical" href="https://www.arhamtechnologies.org/privacy-policy" />
+    <meta name="theme-color" content="#1F150D" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #faf7f2;
+        --surface: #ffffff;
+        --surface-alt: #f3ede3;
+        --ink: #26160c;
+        --ink-muted: #5c4637;
+        --walnut: #1f150d;
+        --walnut-border: #3a2910;
+        --gold: #8c5e2d;
+        --gold-light: #d5c4a1;
+        --gold-bright: #b89f70;
+        --border: #e4d8c8;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background-color: var(--bg);
+        color: var(--ink);
+        font-family: "Plus Jakarta Sans", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+        line-height: 1.7;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .visually-hidden:where(:not(:focus-within, :active)) {
+        position: absolute !important;
+        clip-path: inset(50%) !important;
+        overflow: hidden !important;
+        width: 1px !important;
+        height: 1px !important;
+        margin: -1px !important;
+        padding: 0 !important;
+        border: 0 !important;
+        white-space: nowrap !important;
+      }
+
+      .skip-link:focus-visible {
+        position: fixed;
+        top: 12px;
+        left: 12px;
+        z-index: 100;
+        padding: 10px 16px;
+        border-radius: 8px;
+        background: var(--gold-bright);
+        color: var(--walnut);
+        font-weight: 700;
+        text-decoration: none;
+        outline: 3px solid #ffffff;
+        outline-offset: 2px;
+      }
+
+      :where(a:any-link, button):focus-visible {
+        outline: 3px solid var(--gold);
+        outline-offset: 3px;
+        border-radius: 6px;
+      }
+
+      header {
+        background-color: var(--walnut);
+        border-bottom: 1px solid var(--walnut-border);
+        color: #faf7f2;
+      }
+
+      header :where(a:any-link):focus-visible {
+        outline-color: #f3dec0;
+      }
+
+      .header-inner {
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 16px 24px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+      }
+
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        text-decoration: none;
+        color: #faf7f2;
+        min-block-size: 44px;
+      }
+
+      .brand-wordmark {
+        font-family: "Cinzel", Georgia, serif;
+        font-size: 1.2rem;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+      }
+
+      .brand-accent {
+        color: var(--gold-bright);
+      }
+
+      nav ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+
+      nav a {
+        display: inline-flex;
+        align-items: center;
+        min-block-size: 44px;
+        padding: 8px 14px;
+        border-radius: 8px;
+        color: var(--gold-light);
+        text-decoration: none;
+        font-size: 0.92rem;
+        font-weight: 600;
+        transition: background-color 0.15s ease, color 0.15s ease;
+      }
+
+      nav a:hover {
+        background-color: #2a1d13;
+        color: #ffffff;
+      }
+
+      nav a[aria-current="page"] {
+        background-color: #2a1d13;
+        color: #ffffff;
+        border: 1px solid var(--gold);
+      }
+
+      main {
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 40px 24px 64px;
+      }
+
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 36px;
+        box-shadow: 0 8px 28px rgba(38, 22, 12, 0.05);
+      }
+
+      .eyebrow {
+        display: inline-block;
+        padding: 4px 12px;
+        border-radius: 999px;
+        background: var(--surface-alt);
+        border: 1px solid var(--border);
+        color: var(--gold);
+        font-size: 0.78rem;
+        font-weight: 700;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        margin-bottom: 12px;
+      }
+
+      h1,
+      h2,
+      h3 {
+        font-family: "Cinzel", Georgia, serif;
+        color: var(--ink);
+        line-height: 1.3;
+      }
+
+      h1 {
+        margin: 0 0 12px;
+        font-size: clamp(1.75rem, 3vw, 2.35rem);
+        outline: none;
+      }
+
+      h2 {
+        margin: 32px 0 12px;
+        font-size: 1.25rem;
+        padding-bottom: 8px;
+        border-bottom: 1px solid var(--border);
+      }
+
+      h3 {
+        margin: 20px 0 8px;
+        font-size: 1.05rem;
+      }
+
+      p {
+        margin: 0 0 14px;
+        color: var(--ink-muted);
+      }
+
+      ul,
+      ol {
+        margin: 0 0 16px;
+        padding-left: 22px;
+        color: var(--ink-muted);
+      }
+
+      li {
+        margin-bottom: 8px;
+      }
+
+      strong {
+        color: var(--ink);
+      }
+
+      .meta-bar {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px 24px;
+        padding: 14px 18px;
+        border-radius: 12px;
+        background: var(--surface-alt);
+        border: 1px solid var(--border);
+        margin: 20px 0 28px;
+        font-size: 0.9rem;
+        color: var(--ink-muted);
+      }
+
+      .table-wrap {
+        overflow-x: auto;
+        margin: 16px 0 24px;
+        border: 1px solid var(--border);
+        border-radius: 12px;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 0.92rem;
+        text-align: left;
+      }
+
+      caption {
+        padding: 12px 16px;
+        font-weight: 700;
+        color: var(--ink);
+        background: var(--surface-alt);
+        text-align: left;
+        border-bottom: 1px solid var(--border);
+      }
+
+      th,
+      td {
+        padding: 12px 16px;
+        border-bottom: 1px solid var(--border);
+        vertical-align: top;
+      }
+
+      th {
+        background: #faf6ef;
+        color: var(--ink);
+        font-weight: 700;
+      }
+
+      tr:last-child td {
+        border-bottom: 0;
+      }
+
+      code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 0.88em;
+        background: var(--surface-alt);
+        padding: 2px 6px;
+        border-radius: 4px;
+        color: var(--ink);
+      }
+
+      a.text-link {
+        color: var(--gold);
+        font-weight: 600;
+      }
+
+      footer {
+        background-color: var(--walnut);
+        border-top: 1px solid var(--walnut-border);
+        color: var(--gold-light);
+        padding: 28px 24px;
+        font-size: 0.88rem;
+      }
+
+      footer :where(a:any-link):focus-visible {
+        outline-color: #f3dec0;
+      }
+
+      .footer-inner {
+        max-width: 960px;
+        margin: 0 auto;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+      }
+
+      .footer-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 18px;
+      }
+
+      .footer-links a {
+        color: var(--gold-light);
+        text-decoration: none;
+        min-block-size: 44px;
+        display: inline-flex;
+        align-items: center;
+      }
+
+      .footer-links a:hover {
+        color: #ffffff;
+        text-decoration: underline;
+      }
+
+      @media (max-width: 640px) {
+        .card {
+          padding: 24px 18px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <a href="#privacy-title" class="skip-link visually-hidden">Skip to main content</a>
+
+    <header>
+      <div class="header-inner">
+        <a href="https://www.arhamtechnologies.org/" class="brand">
+          <svg
+            role="img"
+            width="36"
+            height="36"
+            viewBox="0 0 100 100"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <title>Arham Technologies</title>
+            <rect width="100" height="100" rx="22" fill="#2A1D13" stroke="#8C5E2D" stroke-width="4" />
+            <path d="M28 74 L50 22 L72 74 L58 74 L50 53 L42 74 Z" fill="#D5C4A1" />
+            <circle cx="50" cy="40" r="5" fill="#B89F70" />
+          </svg>
+          <span class="brand-wordmark">ARHAM <span class="brand-accent">TECH</span></span>
+        </a>
+
+        <nav aria-label="Primary">
+          <ul>
+            <li><a href="https://www.arhamtechnologies.org/">Home</a></li>
+            <li><a href="https://www.arhamtechnologies.org/privacy-policy" aria-current="page">Privacy Policy</a></li>
+            <li><a href="https://www.arhamtechnologies.org/data-deletion">Data Deletion</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <article class="card">
+        <span class="eyebrow">Meta Platform Compliance</span>
+        <h1 id="privacy-title" tabindex="-1">Privacy Policy for AutoPoster</h1>
+        <p>
+          This Privacy Policy explains how <strong>Arham Technologies Ltd</strong> (operating under
+          <strong>Royal Group</strong>) collects, uses, stores, and protects information processed
+          through the <strong>AutoPoster</strong> application (Meta App ID: <code>1690535762701769</code>)
+          and its companion services hosted at
+          <a href="https://www.arhamtechnologies.org/" class="text-link">www.arhamtechnologies.org</a>.
+        </p>
+
+        <div class="meta-bar">
+          <div><strong>Effective Date:</strong> December 3, 2026</div>
+          <div><strong>Application:</strong> AutoPoster (Meta App ID 1690535762701769)</div>
+          <div>
+            <strong>Contact Email:</strong>
+            <a href="mailto:ArhamTechnologiesLtd@gmail.com" class="text-link">ArhamTechnologiesLtd@gmail.com</a>
+          </div>
+        </div>
+
+        <h2>1. Purpose of the Application</h2>
+        <p>
+          <strong>AutoPoster</strong> is an internal and authorized media-publishing automation tool
+          designed to schedule and publish short-form video Reels, standard videos, captions, and custom
+          thumbnail cover images to Facebook Pages and connected Instagram Business Accounts owned or
+          managed by Arham Technologies Ltd / Royal Group.
+        </p>
+
+        <h2>2. Information We Collect and Process</h2>
+        <p>
+          When an administrator authorizes AutoPoster via Meta Login / Facebook Login for Business,
+          the application receives only the minimum account and publishing identifiers required to
+          publish scheduled media:
+        </p>
+        <ul>
+          <li>
+            <strong>Public Profile &amp; Business Assets:</strong> Basic account name, Business Portfolio
+            identifier, managed Facebook Page IDs, Page names, and linked Instagram Business Account IDs
+            retrieved via <code>public_profile</code>, <code>pages_show_list</code>, and
+            <code>business_management</code>.
+          </li>
+          <li>
+            <strong>Access Tokens:</strong> Authorized Page Access Tokens issued by Meta solely to execute
+            API requests on behalf of the connected Pages and Instagram accounts.
+          </li>
+          <li>
+            <strong>Media &amp; Publishing Metadata:</strong> Video files, thumbnail cover images, titles,
+            descriptions, hashtags, scheduled timestamps, and resulting Meta media IDs / permalinks stored
+            in publishing logs (<code>posted.json</code>).
+          </li>
+          <li>
+            <strong>Engagement &amp; Status Readouts:</strong> Upload processing statuses, Reel visibility
+            checks, and post engagement diagnostics retrieved via <code>pages_read_engagement</code>.
+          </li>
+        </ul>
+
+        <div class="table-wrap">
+          <table>
+            <caption>Meta Graph API Permissions &amp; Data Usage</caption>
+            <thead>
+              <tr>
+                <th scope="col">Permission</th>
+                <th scope="col">Purpose in AutoPoster</th>
+                <th scope="col">Data Shared with Third Parties</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>pages_show_list</code> &amp; <code>business_management</code></td>
+                <td>Identify authorized Facebook Pages and connected Instagram Business accounts.</td>
+                <td>None</td>
+              </tr>
+              <tr>
+                <td><code>pages_manage_posts</code></td>
+                <td>Upload and schedule Reels, videos, captions, and preferred cover thumbnails to Facebook Pages.</td>
+                <td>None</td>
+              </tr>
+              <tr>
+                <td><code>pages_read_engagement</code></td>
+                <td>Verify Reel processing status, published state, and basic view diagnostics.</td>
+                <td>None</td>
+              </tr>
+              <tr>
+                <td><code>instagram_basic</code> &amp; <code>instagram_content_publish</code></td>
+                <td>Create and publish Instagram Reels containers and custom cover images for linked business accounts.</td>
+                <td>None</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>3. How We Use Your Data</h2>
+        <ul>
+          <li>To upload, schedule, and publish authorized videos, Reels, captions, and thumbnails.</li>
+          <li>To prevent duplicate uploads by recording published media IDs and timestamps.</li>
+          <li>To verify that scheduled content processed without API or encoding errors.</li>
+        </ul>
+        <p>
+          We <strong>do not</strong> sell, rent, trade, or distribute Meta user data, Page data, or access
+          tokens to any advertising network, data broker, or unrelated third party.
+        </p>
+
+        <h2>4. Data Storage, Security &amp; Retention</h2>
+        <ul>
+          <li>
+            <strong>Token Security:</strong> Access tokens are stored in restricted configuration files
+            and encrypted environment secrets (GitHub Actions / Cloudflare Worker secrets) accessible only
+            to authorized administrators.
+          </li>
+          <li>
+            <strong>Media Cleanup:</strong> Queued video and thumbnail files used for scheduled cloud
+            publishing are deleted from repository storage automatically once Meta confirms publication.
+          </li>
+          <li>
+            <strong>Retention Period:</strong> Publication IDs and log records are retained only while the
+            linked Page or Instagram account remains actively connected to AutoPoster, or until deletion
+            is requested.
+          </li>
+        </ul>
+
+        <h2>5. User Rights &amp; Data Deletion</h2>
+        <p>
+          You may revoke AutoPoster&apos;s access to your Facebook Pages or Instagram Business Accounts at
+          any time through your Meta account settings, or request complete deletion of stored tokens and
+          logs. Full step-by-step instructions are published on our
+          <a href="https://www.arhamtechnologies.org/data-deletion" class="text-link">User Data Deletion Instructions</a>
+          page.
+        </p>
+
+        <h2>6. Changes to This Policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time to reflect Meta Platform policy changes or
+          operational updates. The updated effective date will always appear at the top of this page.
+        </p>
+
+        <h2>7. Contact Us</h2>
+        <p>
+          If you have any questions regarding this Privacy Policy or how AutoPoster handles Meta data,
+          please contact:
+        </p>
+        <ul>
+          <li><strong>Operator:</strong> Arham Technologies Ltd (Yasir Islam Butt)</li>
+          <li><strong>Email:</strong> <a href="mailto:ArhamTechnologiesLtd@gmail.com" class="text-link">ArhamTechnologiesLtd@gmail.com</a></li>
+          <li><strong>Website:</strong> <a href="https://www.arhamtechnologies.org/" class="text-link">https://www.arhamtechnologies.org/</a></li>
+        </ul>
+      </article>
+    </main>
+
+    <footer>
+      <div class="footer-inner">
+        <div>&copy; 2026 Arham Technologies Ltd. All Rights Reserved.</div>
+        <div class="footer-links">
+          <a href="https://www.arhamtechnologies.org/">Home</a>
+          <a href="https://www.arhamtechnologies.org/privacy-policy">Privacy Policy</a>
+          <a href="https://www.arhamtechnologies.org/data-deletion">User Data Deletion</a>
+          <a href="mailto:ArhamTechnologiesLtd@gmail.com">Contact</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

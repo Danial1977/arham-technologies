@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>User Data Deletion Instructions — AutoPoster | Arham Technologies</title>
+    <meta
+      name="description"
+      content="Step-by-step instructions for revoking access and requesting deletion of Facebook and Instagram data stored by the AutoPoster app (Arham Technologies Ltd)."
+    />
+    <link rel="canonical" href="https://www.arhamtechnologies.org/data-deletion" />
+    <meta name="theme-color" content="#1F150D" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #faf7f2;
+        --surface: #ffffff;
+        --surface-alt: #f3ede3;
+        --ink: #26160c;
+        --ink-muted: #5c4637;
+        --walnut: #1f150d;
+        --walnut-border: #3a2910;
+        --gold: #8c5e2d;
+        --gold-light: #d5c4a1;
+        --gold-bright: #b89f70;
+        --border: #e4d8c8;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background-color: var(--bg);
+        color: var(--ink);
+        font-family: "Plus Jakarta Sans", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+        line-height: 1.7;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .visually-hidden:where(:not(:focus-within, :active)) {
+        position: absolute !important;
+        clip-path: inset(50%) !important;
+        overflow: hidden !important;
+        width: 1px !important;
+        height: 1px !important;
+        margin: -1px !important;
+        padding: 0 !important;
+        border: 0 !important;
+        white-space: nowrap !important;
+      }
+
+      .skip-link:focus-visible {
+        position: fixed;
+        top: 12px;
+        left: 12px;
+        z-index: 100;
+        padding: 10px 16px;
+        border-radius: 8px;
+        background: var(--gold-bright);
+        color: var(--walnut);
+        font-weight: 700;
+        text-decoration: none;
+        outline: 3px solid #ffffff;
+        outline-offset: 2px;
+      }
+
+      :where(a:any-link, button):focus-visible {
+        outline: 3px solid var(--gold);
+        outline-offset: 3px;
+        border-radius: 6px;
+      }
+
+      header {
+        background-color: var(--walnut);
+        border-bottom: 1px solid var(--walnut-border);
+        color: #faf7f2;
+      }
+
+      header :where(a:any-link):focus-visible {
+        outline-color: #f3dec0;
+      }
+
+      .header-inner {
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 16px 24px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+      }
+
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        text-decoration: none;
+        color: #faf7f2;
+        min-block-size: 44px;
+      }
+
+      .brand-wordmark {
+        font-family: "Cinzel", Georgia, serif;
+        font-size: 1.2rem;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+      }
+
+      .brand-accent {
+        color: var(--gold-bright);
+      }
+
+      nav ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+
+      nav a {
+        display: inline-flex;
+        align-items: center;
+        min-block-size: 44px;
+        padding: 8px 14px;
+        border-radius: 8px;
+        color: var(--gold-light);
+        text-decoration: none;
+        font-size: 0.92rem;
+        font-weight: 600;
+        transition: background-color 0.15s ease, color 0.15s ease;
+      }
+
+      nav a:hover {
+        background-color: #2a1d13;
+        color: #ffffff;
+      }
+
+      nav a[aria-current="page"] {
+        background-color: #2a1d13;
+        color: #ffffff;
+        border: 1px solid var(--gold);
+      }
+
+      main {
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 40px 24px 64px;
+      }
+
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 36px;
+        box-shadow: 0 8px 28px rgba(38, 22, 12, 0.05);
+      }
+
+      .eyebrow {
+        display: inline-block;
+        padding: 4px 12px;
+        border-radius: 999px;
+        background: var(--surface-alt);
+        border: 1px solid var(--border);
+        color: var(--gold);
+        font-size: 0.78rem;
+        font-weight: 700;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        margin-bottom: 12px;
+      }
+
+      h1,
+      h2,
+      h3 {
+        font-family: "Cinzel", Georgia, serif;
+        color: var(--ink);
+        line-height: 1.3;
+      }
+
+      h1 {
+        margin: 0 0 12px;
+        font-size: clamp(1.75rem, 3vw, 2.35rem);
+        outline: none;
+      }
+
+      h2 {
+        margin: 32px 0 12px;
+        font-size: 1.25rem;
+        padding-bottom: 8px;
+        border-bottom: 1px solid var(--border);
+      }
+
+      p {
+        margin: 0 0 14px;
+        color: var(--ink-muted);
+      }
+
+      ul,
+      ol {
+        margin: 0 0 18px;
+        padding-left: 22px;
+        color: var(--ink-muted);
+      }
+
+      li {
+        margin-bottom: 10px;
+      }
+
+      strong {
+        color: var(--ink);
+      }
+
+      .callout {
+        padding: 18px 20px;
+        border-radius: 12px;
+        background: var(--surface-alt);
+        border: 1px solid var(--border);
+        border-left: 4px solid var(--gold);
+        margin: 20px 0 28px;
+      }
+
+      .callout p:last-child {
+        margin-bottom: 0;
+      }
+
+      code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 0.88em;
+        background: var(--surface-alt);
+        padding: 2px 6px;
+        border-radius: 4px;
+        color: var(--ink);
+      }
+
+      a.text-link {
+        color: var(--gold);
+        font-weight: 600;
+      }
+
+      .cta-row {
+        margin-top: 20px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      .btn-primary {
+        display: inline-flex;
+        align-items: center;
+        min-block-size: 44px;
+        padding: 10px 20px;
+        border-radius: 10px;
+        background: linear-gradient(135deg, #8c5e2d, #523c1b);
+        color: #ffffff;
+        font-weight: 700;
+        text-decoration: none;
+      }
+
+      .btn-primary:hover {
+        background: linear-gradient(135deg, #734a1f, #3b2a12);
+      }
+
+      footer {
+        background-color: var(--walnut);
+        border-top: 1px solid var(--walnut-border);
+        color: var(--gold-light);
+        padding: 28px 24px;
+        font-size: 0.88rem;
+      }
+
+      footer :where(a:any-link):focus-visible {
+        outline-color: #f3dec0;
+      }
+
+      .footer-inner {
+        max-width: 960px;
+        margin: 0 auto;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+      }
+
+      .footer-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 18px;
+      }
+
+      .footer-links a {
+        color: var(--gold-light);
+        text-decoration: none;
+        min-block-size: 44px;
+        display: inline-flex;
+        align-items: center;
+      }
+
+      .footer-links a:hover {
+        color: #ffffff;
+        text-decoration: underline;
+      }
+
+      @media (max-width: 640px) {
+        .card {
+          padding: 24px 18px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <a href="#deletion-title" class="skip-link visually-hidden">Skip to main content</a>
+
+    <header>
+      <div class="header-inner">
+        <a href="https://www.arhamtechnologies.org/" class="brand">
+          <svg
+            role="img"
+            width="36"
+            height="36"
+            viewBox="0 0 100 100"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <title>Arham Technologies</title>
+            <rect width="100" height="100" rx="22" fill="#2A1D13" stroke="#8C5E2D" stroke-width="4" />
+            <path d="M28 74 L50 22 L72 74 L58 74 L50 53 L42 74 Z" fill="#D5C4A1" />
+            <circle cx="50" cy="40" r="5" fill="#B89F70" />
+          </svg>
+          <span class="brand-wordmark">ARHAM <span class="brand-accent">TECH</span></span>
+        </a>
+
+        <nav aria-label="Primary">
+          <ul>
+            <li><a href="https://www.arhamtechnologies.org/">Home</a></li>
+            <li><a href="https://www.arhamtechnologies.org/privacy-policy">Privacy Policy</a></li>
+            <li><a href="https://www.arhamtechnologies.org/data-deletion" aria-current="page">Data Deletion</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <article class="card">
+        <span class="eyebrow">User Rights &amp; Data Removal</span>
+        <h1 id="deletion-title" tabindex="-1">User Data Deletion Instructions</h1>
+        <p>
+          <strong>AutoPoster</strong> (Meta App ID: <code>1690535762701769</code>), operated by
+          <strong>Arham Technologies Ltd</strong>, only stores configuration identifiers, Page/Instagram
+          access tokens, and publishing logs required to automate scheduled video uploads on authorized
+          Facebook Pages and Instagram Business Accounts.
+        </p>
+
+        <div class="callout">
+          <p>
+            <strong>Fast Removal Guarantee:</strong> You can revoke AutoPoster&apos;s permissions at any
+            moment from your Facebook or Instagram settings and request complete deletion of any stored
+            tokens, queue entries, and logs within <strong>48 hours</strong>.
+          </p>
+        </div>
+
+        <h2>Option 1: Remove App Access via Facebook Settings</h2>
+        <ol>
+          <li>Log in to your Facebook account and open <strong>Settings &amp; privacy &rarr; Settings</strong>.</li>
+          <li>In the left menu, navigate to <strong>Security and login &rarr; Business integrations</strong> (or <strong>Apps and websites</strong>).</li>
+          <li>Locate <strong>AutoPoster</strong> in the list of connected apps.</li>
+          <li>Click <strong>Remove</strong> and confirm removal to revoke all Page tokens immediately.</li>
+        </ol>
+
+        <h2>Option 2: Remove App Access via Instagram</h2>
+        <ol>
+          <li>Open Instagram and go to <strong>Settings &rarr; Website permissions &rarr; Apps and websites</strong>.</li>
+          <li>Select <strong>AutoPoster</strong> under <strong>Active</strong>.</li>
+          <li>Tap <strong>Remove</strong> to revoke Instagram publishing permissions.</li>
+        </ol>
+
+        <h2>Option 3: Request Complete Server &amp; Log Data Deletion</h2>
+        <p>
+          To have all locally cached Page IDs, access tokens, queue rows, media files, and publishing log
+          entries (<code>posted.json</code>) permanently erased from our systems, send an email request with
+          the details below:
+        </p>
+        <ul>
+          <li>
+            <strong>Recipient Email:</strong>
+            <a href="mailto:ArhamTechnologiesLtd@gmail.com?subject=Data%20Deletion%20Request%20-%20AutoPoster" class="text-link">ArhamTechnologiesLtd@gmail.com</a>
+          </li>
+          <li><strong>Email Subject:</strong> <code>Data Deletion Request - AutoPoster</code></li>
+          <li>
+            <strong>Required Details:</strong> Your Facebook Page ID, Page name, or Instagram Business
+            username connected to the app.
+          </li>
+        </ul>
+
+        <p>
+          Upon receiving your request, our engineering team will purge all associated tokens, queued media
+          files, and publication records within <strong>48 hours</strong> and reply with a confirmation
+          notice. For additional details on how data is handled, review our
+          <a href="https://www.arhamtechnologies.org/privacy-policy" class="text-link">Privacy Policy</a>.
+        </p>
+
+        <div class="cta-row">
+          <a
+            href="mailto:ArhamTechnologiesLtd@gmail.com?subject=Data%20Deletion%20Request%20-%20AutoPoster"
+            class="btn-primary"
+          >
+            Request Data Deletion by Email
+          </a>
+        </div>
+      </article>
+    </main>
+
+    <footer>
+      <div class="footer-inner">
+        <div>&copy; 2026 Arham Technologies Ltd. All Rights Reserved.</div>
+        <div class="footer-links">
+          <a href="https://www.arhamtechnologies.org/">Home</a>
+          <a href="https://www.arhamtechnologies.org/privacy-policy">Privacy Policy</a>
+          <a href="https://www.arhamtechnologies.org/data-deletion">User Data Deletion</a>
+          <a href="mailto:ArhamTechnologiesLtd@gmail.com">Contact</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
