@@ -13,7 +13,7 @@ export default function FounderSection() {
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#F5EFE6] border border-[#E8DFD5] text-xs font-bold text-[#8C5E2D] uppercase tracking-widest mb-3">
             <Award className="w-3.5 h-3.5 text-[#8C5E2D]" /> Leadership & Pedigree
           </div>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#26160C] tracking-tight font-['Cinzel']">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#26160C] tracking-tight font-['Manrope']">
             Led by Over <span className="bg-gradient-to-r from-[#8C5E2D] via-[#B89F70] to-[#523C1B] bg-clip-text text-transparent">25 Years of Enterprise IT Mastery</span>
           </h2>
           <p className="mt-4 text-base sm:text-lg text-[#664E40]">
@@ -30,7 +30,7 @@ export default function FounderSection() {
               <div className="relative inline-block mb-6">
                 <div className="w-40 h-40 sm:w-48 sm:h-48 rounded-3xl bg-gradient-to-tr from-[#8C5E2D] via-[#B89F70] to-[#523C1B] p-1 shadow-xl shadow-[#8C5E2D]/20">
                   <div className="w-full h-full bg-[#FAF7F2] rounded-[22px] flex flex-col items-center justify-center p-4 text-center">
-                    <span className="text-4xl sm:text-5xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-[#8C5E2D] to-[#523C1B] font-['Cinzel']">
+                    <span className="text-4xl sm:text-5xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-[#8C5E2D] to-[#523C1B] font-['Manrope']">
                       YIB
                     </span>
                     <span className="text-xs uppercase tracking-widest text-[#26160C] mt-2 font-bold">
@@ -46,7 +46,7 @@ export default function FounderSection() {
                 </div>
               </div>
 
-              <h3 className="text-2xl font-bold text-[#26160C] font-['Cinzel']">
+              <h3 className="text-2xl font-bold text-[#26160C] font-['Manrope']">
                 Yasir Islam Butt
               </h3>
               <p className="text-sm font-bold text-[#8C5E2D] mt-1">

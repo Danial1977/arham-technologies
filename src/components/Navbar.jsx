@@ -63,10 +63,10 @@ export default function Navbar({ onOpenDatabase }) {
                 </div>
                 <div>
                   <div className="flex items-center gap-1.5">
-                    <span className="text-xl font-bold tracking-wider text-[#26160C] font-['Cinzel']">
+                    <span className="text-xl font-bold tracking-wider text-[#26160C] font-['Manrope']">
                       ARHAM
                     </span>
-                    <span className="text-xl font-bold text-[#8C5E2D] font-['Cinzel']">
+                    <span className="text-xl font-bold text-[#8C5E2D] font-['Manrope']">
                       TECH
                     </span>
                   </div>

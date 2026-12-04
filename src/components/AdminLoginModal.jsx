@@ -55,7 +55,7 @@ export default function AdminLoginModal({ isOpen, onClose, onSuccess }) {
               <Lock className="w-6 h-6 text-[#8C5E2D]" />
             </div>
           </div>
-          <h2 className="text-2xl font-bold text-[#26160C] font-['Cinzel'] tracking-tight">
+          <h2 className="text-2xl font-bold text-[#26160C] font-['Manrope'] tracking-tight">
             Admin Portal Access
           </h2>
           <p className="text-xs text-[#664E40] mt-1 leading-relaxed">

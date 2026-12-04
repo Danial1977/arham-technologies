@@ -10,7 +10,7 @@ export default function TechStackTicker() {
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FAF7F2] border border-[#E8DFD5] text-xs font-bold text-[#8C5E2D] uppercase tracking-widest mb-3">
             <Cpu className="w-3.5 h-3.5 text-[#8C5E2D]" /> Frontier AI Architecture
           </div>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#26160C] tracking-tight font-['Cinzel']">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#26160C] tracking-tight font-['Manrope']">
             Mastery Across <span className="bg-gradient-to-r from-[#8C5E2D] via-[#B89F70] to-[#523C1B] bg-clip-text text-transparent">Frontier AI & Cloud Engines</span>
           </h2>
           <p className="mt-4 text-base sm:text-lg text-[#664E40]">
@@ -32,7 +32,7 @@ export default function TechStackTicker() {
                   </span>
                   <ArrowUpRight className="w-4 h-4 text-[#8C7A6D] group-hover:text-[#8C5E2D] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
                 </div>
-                <h3 className="text-xl font-bold text-[#26160C] font-['Cinzel'] mb-2 group-hover:text-[#8C5E2D] transition-colors">
+                <h3 className="text-xl font-bold text-[#26160C] font-['Manrope'] mb-2 group-hover:text-[#8C5E2D] transition-colors">
                   {tech.name}
                 </h3>
                 <p className="text-xs font-bold text-[#8C5E2D] mb-3">

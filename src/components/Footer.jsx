@@ -28,10 +28,10 @@ export default function Footer({ onOpenDatabase }) {
                 </div>
               </div>
               <div className="flex items-center gap-1.5">
-                <span className="text-xl font-bold tracking-wider text-[#FAF7F2] font-['Cinzel']">
+                <span className="text-xl font-bold tracking-wider text-[#FAF7F2] font-['Manrope']">
                   ARHAM
                 </span>
-                <span className="text-xl font-bold text-[#B89F70] font-['Cinzel']">
+                <span className="text-xl font-bold text-[#B89F70] font-['Manrope']">
                   TECH
                 </span>
               </div>
@@ -63,7 +63,7 @@ export default function Footer({ onOpenDatabase }) {
 
           {/* Core Solutions */}
           <div>
-            <h4 className="text-[#FAF7F2] font-bold text-xs uppercase tracking-wider mb-4 font-['Cinzel']">
+            <h4 className="text-[#FAF7F2] font-bold text-xs uppercase tracking-wider mb-4 font-['Manrope']">
               Core Capabilities
             </h4>
             <ul className="space-y-2.5 text-xs text-[#D5C4A1]">
@@ -90,7 +90,7 @@ export default function Footer({ onOpenDatabase }) {
 
           {/* Frontier Models */}
           <div>
-            <h4 className="text-[#FAF7F2] font-bold text-xs uppercase tracking-wider mb-4 font-['Cinzel']">
+            <h4 className="text-[#FAF7F2] font-bold text-xs uppercase tracking-wider mb-4 font-['Manrope']">
               Frontier Stack
             </h4>
             <ul className="space-y-2.5 text-xs text-[#D5C4A1]">
@@ -105,7 +105,7 @@ export default function Footer({ onOpenDatabase }) {
 
           {/* Newsletter Box */}
           <div>
-            <h4 className="text-[#FAF7F2] font-bold text-xs uppercase tracking-wider mb-4 font-['Cinzel']">
+            <h4 className="text-[#FAF7F2] font-bold text-xs uppercase tracking-wider mb-4 font-['Manrope']">
               Executive Briefing
             </h4>
             <p className="text-xs text-[#A69282] mb-3">

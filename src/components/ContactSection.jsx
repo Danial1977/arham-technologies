@@ -122,7 +122,7 @@ export default function ContactSection({ prefillData, onOpenDatabase }) {
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#F5EFE6] border border-[#E8DFD5] text-xs font-bold text-[#8C5E2D] uppercase tracking-widest mb-3">
             <Mail className="w-3.5 h-3.5 text-[#8C5E2D]" /> Direct Consultation
           </div>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#26160C] tracking-tight font-['Cinzel']">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#26160C] tracking-tight font-['Manrope']">
             Let's Engineer Your <span className="bg-gradient-to-r from-[#8C5E2D] via-[#B89F70] to-[#523C1B] bg-clip-text text-transparent">AI Advantage</span>
           </h2>
           <p className="mt-4 text-base sm:text-lg text-[#664E40]">
@@ -135,7 +135,7 @@ export default function ContactSection({ prefillData, onOpenDatabase }) {
           {/* Left Column: Direct Info & Credentials */}
           <div className="lg:col-span-5 space-y-6">
             <div className="glass-panel bg-[#FAF7F2] p-8 rounded-2xl border border-[#E8DFD5] space-y-6 shadow-xs">
-              <h3 className="text-xl font-bold text-[#26160C] font-['Cinzel'] flex items-center gap-2">
+              <h3 className="text-xl font-bold text-[#26160C] font-['Manrope'] flex items-center gap-2">
                 <Sparkles className="w-5 h-5 text-[#8C5E2D]" />
                 <span>Executive Office</span>
               </h3>
@@ -216,7 +216,7 @@ export default function ContactSection({ prefillData, onOpenDatabase }) {
                     <CheckCircle className="w-8 h-8" />
                   </div>
 
-                  <h3 className="text-2xl font-bold text-[#26160C] font-['Cinzel']">
+                  <h3 className="text-2xl font-bold text-[#26160C] font-['Manrope']">
                     Consultation Request Confirmed
                   </h3>
                   <p className="text-[#664E40] text-sm max-w-md mx-auto leading-relaxed">

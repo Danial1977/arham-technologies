@@ -22,7 +22,7 @@ export default function Hero() {
           </div>
 
           {/* Main Headline */}
-          <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-[#26160C] leading-[1.1] mb-6 font-['Cinzel']">
+          <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-[#26160C] leading-[1.1] mb-6 font-['Manrope']">
             Autonomous <span className="bg-gradient-to-r from-[#8C5E2D] via-[#B89F70] to-[#523C1B] bg-clip-text text-transparent">AI Solutions</span> & Media Automation Built for Scale
           </h1>
 
@@ -88,7 +88,7 @@ export default function Hero() {
               key={idx}
               className="glass-panel p-6 rounded-2xl border border-[#E8DFD5] shadow-xs relative overflow-hidden group hover:border-[#8C5E2D]/50 hover:shadow-md transition-all duration-300"
             >
-              <div className="text-3xl sm:text-4xl font-extrabold text-[#26160C] font-['Cinzel'] group-hover:text-[#8C5E2D] transition-all">
+              <div className="text-3xl sm:text-4xl font-extrabold text-[#26160C] font-['Manrope'] group-hover:text-[#8C5E2D] transition-all">
                 {stat.value}
               </div>
               <div className="text-sm font-bold text-[#8C5E2D] mt-1">

@@ -43,9 +43,9 @@ export default {
         }
       },
       fontFamily: {
-        serif: ["'Cinzel'", "'Cormorant Garamond'", 'Georgia', 'serif'],
+        heading: ["'Manrope'", "'Plus Jakarta Sans'", 'sans-serif'],
         sans: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
-        cinzel: ["'Cinzel'", 'Georgia', 'serif'],
+        manrope: ["'Manrope'", 'sans-serif'],
       },
       animation: {
         'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',

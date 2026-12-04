@@ -205,7 +205,7 @@ export default function HeroCarousel() {
                     <span className="flex h-2 w-2 rounded-full bg-[#00875A] animate-pulse" />
                     <span>BANNER 1 OF 8 • Autonomous AI Core</span>
                   </div>
-                  <h1 className="text-lg sm:text-xl md:text-2xl lg:text-[34px] font-extrabold text-[#26160C] leading-snug mb-3 font-['Cinzel'] tracking-tight">
+                  <h1 className="text-lg sm:text-xl md:text-2xl lg:text-[34px] font-extrabold text-[#26160C] leading-snug mb-3 font-['Manrope'] tracking-tight">
                     Autonomous AI Solutions & Swarms with <span className="bg-gradient-to-r from-[#8C5E2D] via-[#A87944] to-[#523C1B] bg-clip-text text-transparent">Claude & Google Antigravity</span>
                   </h1>
                   <p className="text-sm sm:text-base text-[#523C2C] mb-5 leading-relaxed max-w-xl font-normal">
@@ -290,7 +290,7 @@ export default function HeroCarousel() {
                     <ShoppingBag className="w-3.5 h-3.5 text-[#8C5E2D]" />
                     <span>BANNER 2 OF 8 • Flagship eCommerce Architecture</span>
                   </div>
-                  <h2 className="text-lg sm:text-xl md:text-2xl lg:text-[34px] font-extrabold text-[#26160C] leading-snug mb-3 font-['Cinzel'] tracking-tight">
+                  <h2 className="text-lg sm:text-xl md:text-2xl lg:text-[34px] font-extrabold text-[#26160C] leading-snug mb-3 font-['Manrope'] tracking-tight">
                     Next-Gen Luxury Retail: <span className="bg-gradient-to-r from-[#8C5E2D] via-[#A87944] to-[#523C1B] bg-clip-text text-transparent">TB-Furnitures E-Commerce Engine</span>
                   </h2>
                   <p className="text-sm sm:text-base text-[#523C2C] mb-5 leading-relaxed max-w-xl font-normal">
@@ -369,7 +369,7 @@ export default function HeroCarousel() {
                     <TrendingUp className="w-3.5 h-3.5 text-[#8C5E2D]" />
                     <span>BANNER 3 OF 8 • Scaled Affiliate Aggregation</span>
                   </div>
-                  <h2 className="text-lg sm:text-xl md:text-2xl lg:text-[34px] font-extrabold text-[#26160C] leading-snug mb-3 font-['Cinzel'] tracking-tight">
+                  <h2 className="text-lg sm:text-xl md:text-2xl lg:text-[34px] font-extrabold text-[#26160C] leading-snug mb-3 font-['Manrope'] tracking-tight">
                     MyBestDiscounts.co.uk: <span className="bg-gradient-to-r from-[#8C5E2D] via-[#A87944] to-[#523C1B] bg-clip-text text-transparent">Millions of Retail Products Ingested</span>
                   </h2>
                   <p className="text-sm sm:text-base text-[#523C2C] mb-5 leading-relaxed max-w-xl font-normal">
@@ -450,7 +450,7 @@ export default function HeroCarousel() {
                     <Film className="w-3.5 h-3.5 text-[#8C5E2D]" />
                     <span>BANNER 4 OF 8 • Automated Content Syndication</span>
                   </div>
-                  <h2 className="text-lg sm:text-xl md:text-2xl lg:text-[34px] font-extrabold text-[#26160C] leading-snug mb-3 font-['Cinzel'] tracking-tight">
+                  <h2 className="text-lg sm:text-xl md:text-2xl lg:text-[34px] font-extrabold text-[#26160C] leading-snug mb-3 font-['Manrope'] tracking-tight">
                     Autonomous <span className="bg-gradient-to-r from-[#8C5E2D] via-[#A87944] to-[#523C1B] bg-clip-text text-transparent">YouTube & Facebook Media Automation</span> Broadcast Engines
                   </h2>
                   <p className="text-sm sm:text-base text-[#523C2C] mb-5 leading-relaxed max-w-xl font-normal">
@@ -525,7 +525,7 @@ export default function HeroCarousel() {
                     <Cpu className="w-3.5 h-3.5 text-[#8C5E2D]" />
                     <span>BANNER 5 OF 8 • Full-Spectrum Digital Engineering</span>
                   </div>
-                  <h2 className="text-lg sm:text-xl md:text-2xl lg:text-[34px] font-extrabold text-[#26160C] leading-snug mb-3 font-['Cinzel'] tracking-tight">
+                  <h2 className="text-lg sm:text-xl md:text-2xl lg:text-[34px] font-extrabold text-[#26160C] leading-snug mb-3 font-['Manrope'] tracking-tight">
                     Full-Spectrum <span className="bg-gradient-to-r from-[#8C5E2D] via-[#A87944] to-[#523C1B] bg-clip-text text-transparent">Enterprise AI Services & Modern Tooling</span> Architecture
                   </h2>
                   <p className="text-sm sm:text-base text-[#523C2C] mb-5 leading-relaxed max-w-xl font-normal">
@@ -606,7 +606,7 @@ export default function HeroCarousel() {
                     <Award className="w-3.5 h-3.5 text-[#8C5E2D]" />
                     <span>BANNER 6 OF 8 • 25+ Years Enterprise IT Heritage</span>
                   </div>
-                  <h2 className="text-lg sm:text-xl md:text-2xl lg:text-[34px] font-extrabold text-[#26160C] leading-snug mb-3 font-['Cinzel'] tracking-tight">
+                  <h2 className="text-lg sm:text-xl md:text-2xl lg:text-[34px] font-extrabold text-[#26160C] leading-snug mb-3 font-['Manrope'] tracking-tight">
                     25+ Years Leadership in <span className="bg-gradient-to-r from-[#8C5E2D] via-[#A87944] to-[#523C1B] bg-clip-text text-transparent">Enterprise IT Architecture & Tier-1 ERPs</span>
                   </h2>
                   <p className="text-sm sm:text-base text-[#523C2C] mb-5 leading-relaxed max-w-xl font-normal">
@@ -698,7 +698,7 @@ export default function HeroCarousel() {
                     <Sparkles className="w-3.5 h-3.5 text-[#8C5E2D]" />
                     <span>BANNER 7 OF 8 • Frontier Model Innovation</span>
                   </div>
-                  <h2 className="text-lg sm:text-xl md:text-2xl lg:text-[34px] font-extrabold text-[#26160C] leading-snug mb-3 font-['Cinzel'] tracking-tight">
+                  <h2 className="text-lg sm:text-xl md:text-2xl lg:text-[34px] font-extrabold text-[#26160C] leading-snug mb-3 font-['Manrope'] tracking-tight">
                     Frontier AI Roadmap: <span className="bg-gradient-to-r from-[#8C5E2D] via-[#A87944] to-[#523C1B] bg-clip-text text-transparent">Google VEO 3, xAI Grok & Beyond</span>
                   </h2>
                   <p className="text-sm sm:text-base text-[#523C2C] mb-5 leading-relaxed max-w-xl font-normal">
@@ -775,7 +775,7 @@ export default function HeroCarousel() {
                     <ShieldCheck className="w-3.5 h-3.5 text-[#8C5E2D]" />
                     <span>BANNER 8 OF 8 • Transatlantic Enterprise Pedigree</span>
                   </div>
-                  <h2 className="text-lg sm:text-xl md:text-2xl lg:text-[34px] font-extrabold text-[#26160C] leading-snug mb-3 font-['Cinzel'] tracking-tight">
+                  <h2 className="text-lg sm:text-xl md:text-2xl lg:text-[34px] font-extrabold text-[#26160C] leading-snug mb-3 font-['Manrope'] tracking-tight">
                     Global Delivery Standards for <span className="bg-gradient-to-r from-[#8C5E2D] via-[#A87944] to-[#523C1B] bg-clip-text text-transparent">Premier UK & USA Fortune 500 Enterprises</span>
                   </h2>
                   <p className="text-sm sm:text-base text-[#523C2C] mb-5 leading-relaxed max-w-xl font-normal">

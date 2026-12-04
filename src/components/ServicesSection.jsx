@@ -53,7 +53,7 @@ export default function ServicesSection() {
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#F5EFE6] border border-[#E8DFD5] text-xs font-bold text-[#8C5E2D] uppercase tracking-widest mb-3">
             Comprehensive Capabilities
           </div>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#26160C] tracking-tight font-['Cinzel']">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#26160C] tracking-tight font-['Manrope']">
             Engineered for <span className="bg-gradient-to-r from-[#8C5E2D] via-[#B89F70] to-[#523C1B] bg-clip-text text-transparent">Exponential Growth</span>
           </h2>
           <p className="mt-4 text-base sm:text-lg text-[#664E40]">
@@ -99,7 +99,7 @@ export default function ServicesSection() {
                   </div>
 
                   {/* Title & Description */}
-                  <h3 className="text-xl font-bold text-[#26160C] font-['Cinzel'] mb-3 group-hover:text-[#8C5E2D] transition-colors">
+                  <h3 className="text-xl font-bold text-[#26160C] font-['Manrope'] mb-3 group-hover:text-[#8C5E2D] transition-colors">
                     {service.title}
                   </h3>
                   <p className="text-sm text-[#664E40] leading-relaxed mb-6">
@@ -155,7 +155,7 @@ export default function ServicesSection() {
                     })()}
                   </div>
                 </div>
-                <h3 className="text-2xl font-bold text-[#26160C] font-['Cinzel']">
+                <h3 className="text-2xl font-bold text-[#26160C] font-['Manrope']">
                   {selectedService.title}
                 </h3>
               </div>

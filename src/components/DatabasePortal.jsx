@@ -190,7 +190,7 @@ export default function DatabasePortal({ onBackToSite }) {
           <div className="w-14 h-14 rounded-2xl bg-gradient-to-tr from-[#8C5E2D] via-[#B89F70] to-[#523C1B] p-1 mx-auto flex items-center justify-center shadow-lg">
             <Lock className="w-6 h-6 text-white" />
           </div>
-          <h2 className="text-2xl font-bold text-[#26160C] font-['Cinzel']">
+          <h2 className="text-2xl font-bold text-[#26160C] font-['Manrope']">
             Arham Technologies Admin Console
           </h2>
           <p className="text-sm text-[#664E40]">
@@ -250,7 +250,7 @@ export default function DatabasePortal({ onBackToSite }) {
                 <Database className="w-4 h-4 text-[#8C5E2D]" />
               </div>
               <div>
-                <h1 className="text-base font-bold text-[#26160C] tracking-tight font-['Cinzel'] flex items-center gap-2">
+                <h1 className="text-base font-bold text-[#26160C] tracking-tight font-['Manrope'] flex items-center gap-2">
                   <span>Arham Central Database</span>
                   <span className="text-[10px] uppercase font-mono px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-300">
                     Live Persistent
@@ -316,7 +316,7 @@ export default function DatabasePortal({ onBackToSite }) {
               <span className="font-semibold uppercase tracking-wider">Total Inquiries</span>
               <Table className="w-4 h-4 text-[#8C5E2D]" />
             </div>
-            <div className="text-3xl font-extrabold text-[#26160C] font-['Cinzel']">
+            <div className="text-3xl font-extrabold text-[#26160C] font-['Manrope']">
               {inquiries.length}
             </div>
             <div className="text-xs text-emerald-700 mt-1 flex items-center gap-1 font-medium">
@@ -329,7 +329,7 @@ export default function DatabasePortal({ onBackToSite }) {
               <span className="font-semibold uppercase tracking-wider">Active Channels</span>
               <YoutubeIcon className="w-4 h-4 text-red-600" />
             </div>
-            <div className="text-3xl font-extrabold text-[#26160C] font-['Cinzel']">
+            <div className="text-3xl font-extrabold text-[#26160C] font-['Manrope']">
               {channels.length}
             </div>
             <div className="text-xs text-[#8C5E2D] mt-1 font-medium">
@@ -342,7 +342,7 @@ export default function DatabasePortal({ onBackToSite }) {
               <span className="font-semibold uppercase tracking-wider">New Uncontacted</span>
               <Clock className="w-4 h-4 text-amber-600" />
             </div>
-            <div className="text-3xl font-extrabold text-[#26160C] font-['Cinzel']">
+            <div className="text-3xl font-extrabold text-[#26160C] font-['Manrope']">
               {inquiries.filter(i => i.status === 'New').length}
             </div>
             <div className="text-xs text-amber-700 mt-1 font-medium">
@@ -355,7 +355,7 @@ export default function DatabasePortal({ onBackToSite }) {
               <span className="font-semibold uppercase tracking-wider">Storage Engine</span>
               <Bot className="w-4 h-4 text-[#8C5E2D]" />
             </div>
-            <div className="text-base font-bold text-[#26160C] font-['Cinzel'] mt-1">
+            <div className="text-base font-bold text-[#26160C] font-['Manrope'] mt-1">
               IndexedDB / Local
             </div>
             <div className="text-xs text-[#664E40] mt-1">
@@ -570,7 +570,7 @@ export default function DatabasePortal({ onBackToSite }) {
           <div className="bg-white rounded-2xl border border-[#E8DFD5] shadow-xs overflow-hidden">
             <div className="p-5 border-b border-[#E8DFD5] bg-[#FAF7F2] flex items-center justify-between">
               <div>
-                <h3 className="font-bold text-[#26160C] font-['Cinzel'] text-base">
+                <h3 className="font-bold text-[#26160C] font-['Manrope'] text-base">
                   Automated Media Syndication Channels
                 </h3>
                 <p className="text-xs text-[#664E40]">
@@ -636,7 +636,7 @@ export default function DatabasePortal({ onBackToSite }) {
         {activeTab === 'sql' && (
           <div className="bg-white rounded-2xl border border-[#E8DFD5] shadow-xs p-6 space-y-4">
             <div>
-              <h3 className="font-bold text-[#26160C] font-['Cinzel'] text-base">
+              <h3 className="font-bold text-[#26160C] font-['Manrope'] text-base">
                 Interactive SQL Query Console
               </h3>
               <p className="text-xs text-[#664E40]">
@@ -736,7 +736,7 @@ export default function DatabasePortal({ onBackToSite }) {
               </div>
             </div>
 
-            <h3 className="text-xl font-bold text-[#26160C] font-['Cinzel'] mb-1">
+            <h3 className="text-xl font-bold text-[#26160C] font-['Manrope'] mb-1">
               {selectedInquiry.name}
             </h3>
             <p className="text-xs text-[#664E40] mb-4">
@@ -792,7 +792,7 @@ export default function DatabasePortal({ onBackToSite }) {
               <X className="w-5 h-5" />
             </button>
 
-            <h3 className="text-xl font-bold text-[#26160C] font-['Cinzel'] mb-4">
+            <h3 className="text-xl font-bold text-[#26160C] font-['Manrope'] mb-4">
               Add New Lead Record
             </h3>
 

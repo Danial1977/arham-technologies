@@ -48,7 +48,7 @@ export default function WhyUsSection() {
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FAF7F2] border border-[#E8DFD5] text-xs font-bold text-[#8C5E2D] uppercase tracking-widest mb-3">
             The Arham Advantage
           </div>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#26160C] tracking-tight font-['Cinzel']">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#26160C] tracking-tight font-['Manrope']">
             Why Visionary Leaders <span className="bg-gradient-to-r from-[#8C5E2D] via-[#B89F70] to-[#523C1B] bg-clip-text text-transparent">Partner With Us</span>
           </h2>
           <p className="mt-4 text-base sm:text-lg text-[#664E40]">
@@ -69,7 +69,7 @@ export default function WhyUsSection() {
                   <div className="w-12 h-12 rounded-xl bg-[#FAF7F2] border border-[#E8DFD5] flex items-center justify-center mb-6 shadow-2xs">
                     <Icon className={`w-6 h-6 ${pillar.accent}`} />
                   </div>
-                  <h3 className="text-lg font-bold text-[#26160C] font-['Cinzel'] mb-3">
+                  <h3 className="text-lg font-bold text-[#26160C] font-['Manrope'] mb-3">
                     {pillar.title}
                   </h3>
                   <p className="text-sm text-[#664E40] leading-relaxed">

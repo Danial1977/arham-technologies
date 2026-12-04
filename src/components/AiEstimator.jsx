@@ -86,7 +86,7 @@ export default function AiEstimator({ onSelectEstimate }) {
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FAF7F2] border border-[#E8DFD5] text-xs font-bold text-[#8C5E2D] uppercase tracking-widest mb-3">
             <Calculator className="w-3.5 h-3.5 text-[#8C5E2D]" /> Interactive ROI & Architecture Planner
           </div>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#26160C] tracking-tight font-['Cinzel']">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#26160C] tracking-tight font-['Manrope']">
             Calculate Your <span className="bg-gradient-to-r from-[#8C5E2D] via-[#B89F70] to-[#523C1B] bg-clip-text text-transparent">AI Acceleration Impact</span>
           </h2>
           <p className="mt-4 text-base sm:text-lg text-[#664E40]">
@@ -170,7 +170,7 @@ export default function AiEstimator({ onSelectEstimate }) {
               <div className="text-sm font-semibold text-[#664E40] mb-1">
                 Target Architecture:
               </div>
-              <div className="text-2xl font-bold text-[#26160C] font-['Cinzel'] mb-6">
+              <div className="text-2xl font-bold text-[#26160C] font-['Manrope'] mb-6">
                 {currentGoalTitle}
               </div>
 
@@ -181,7 +181,7 @@ export default function AiEstimator({ onSelectEstimate }) {
                     <Clock className="w-3.5 h-3.5 text-[#8C5E2D]" />
                     <span>Hours Saved / Mo</span>
                   </div>
-                  <div className="text-2xl sm:text-3xl font-extrabold text-[#26160C] font-['Cinzel']">
+                  <div className="text-2xl sm:text-3xl font-extrabold text-[#26160C] font-['Manrope']">
                     {currentResult.hours}+
                   </div>
                   <div className="text-[11px] text-emerald-700 font-semibold mt-1">
@@ -194,7 +194,7 @@ export default function AiEstimator({ onSelectEstimate }) {
                     <TrendingUp className="w-3.5 h-3.5 text-[#8C5E2D]" />
                     <span>Velocity Gain</span>
                   </div>
-                  <div className="text-2xl sm:text-3xl font-extrabold text-[#8C5E2D] font-['Cinzel']">
+                  <div className="text-2xl sm:text-3xl font-extrabold text-[#8C5E2D] font-['Manrope']">
                     {currentResult.multiplier}
                   </div>
                   <div className="text-[11px] text-[#664E40] font-medium mt-1">

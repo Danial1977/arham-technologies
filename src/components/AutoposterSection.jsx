@@ -149,7 +149,7 @@ export default function AutoposterSection() {
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white border border-[#E8DFD5] text-xs font-bold text-[#8C5E2D] uppercase tracking-widest mb-3 shadow-2xs">
             Interactive Workflow Blueprint
           </div>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#26160C] tracking-tight font-['Cinzel']">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#26160C] tracking-tight font-['Manrope']">
             AI Automation:{' '}
             <span className="bg-gradient-to-r from-[#8C5E2D] via-[#B89F70] to-[#523C1B] bg-clip-text text-transparent">
               Autoposter
@@ -295,7 +295,7 @@ export default function AutoposterSection() {
                 <div className="w-9 h-9 rounded-lg bg-[#1F150D] border border-[#8C5E2D] flex items-center justify-center text-[#B89F70]">
                   <CurrentIcon className="w-4 h-4" />
                 </div>
-                <h3 className="text-lg font-bold text-[#FAF7F2] font-['Cinzel']">
+                <h3 className="text-lg font-bold text-[#FAF7F2] font-['Manrope']">
                   {current.title}
                 </h3>
                 <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-[#1F150D] border border-[#8C5E2D]/60 text-[#D5C4A1]">
@@ -308,7 +308,7 @@ export default function AutoposterSection() {
             </div>
 
             <div className="lg:col-span-5 rounded-2xl bg-[#2A1D13] border border-[#3A2910] p-5 sm:p-6">
-              <h4 className="text-xs font-bold uppercase tracking-wider text-[#B89F70] mb-3 font-['Cinzel']">
+              <h4 className="text-xs font-bold uppercase tracking-wider text-[#B89F70] mb-3 font-['Manrope']">
                 Section Details &amp; Safeguards
               </h4>
               <ul className="space-y-2.5 text-xs sm:text-sm text-[#FAF7F2]">

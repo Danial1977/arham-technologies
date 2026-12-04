@@ -24,8 +24,9 @@
   }
 
   h1, h2, h3, h4, h5, h6 {
-    font-family: 'Cinzel', 'Space Grotesk', 'Plus Jakarta Sans', serif;
-    letter-spacing: -0.01em;
+    font-family: 'Manrope', 'Plus Jakarta Sans', sans-serif;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
     color: #26160C;
   }
 }
