@@ -3,6 +3,7 @@ import Navbar from './components/Navbar';
 import HeroCarousel from './components/HeroCarousel';
 import TechStackTicker from './components/TechStackTicker';
 import ServicesSection from './components/ServicesSection';
+import AutoposterSection from './components/AutoposterSection';
 import AiEstimator from './components/AiEstimator';
 import FounderSection from './components/FounderSection';
 import WhyUsSection from './components/WhyUsSection';
@@ -63,6 +64,7 @@ export default function App() {
         <HeroCarousel />
         <TechStackTicker />
         <ServicesSection />
+        <AutoposterSection />
         <AiEstimator onSelectEstimate={handleSelectEstimate} />
         <FounderSection />
         <WhyUsSection />

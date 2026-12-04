@@ -33,6 +33,7 @@ export default function Navbar({ onOpenDatabase }) {
 
   const navLinks = [
     { name: 'Services', href: '#services' },
+    { name: 'Autoposter', href: '#autoposter' },
     { name: 'Frontier Tech', href: '#technologies' },
     { name: 'AI Solution Estimator', href: '#ai-estimator' },
     { name: 'Leadership & Pedigree', href: '#founder' },
@@ -76,7 +77,7 @@ export default function Navbar({ onOpenDatabase }) {
               </a>
 
               {/* Generous margin between Logo and Services Menu */}
-              <nav className="hidden lg:flex items-center gap-8 ml-14 xl:ml-20">
+              <nav className="hidden lg:flex items-center gap-6 xl:gap-7 ml-10 xl:ml-14">
                 {navLinks.map((link) => (
                   <a
                     key={link.name}

@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Automation: Autoposter | Arham Technologies</title>
+  <meta name="description" content="Interactive workflow architecture of AutoPoster by Arham Technologies: automated multi-platform publishing across YouTube, Facebook, and Instagram." />
+  <style>
+    :root {
+      --bg: #1F150D;
+      --surface: #2A1D13;
+      --surface-2: #2E2014;
+      --border: #3A2910;
+      --text: #FAF7F2;
+      --muted: #D5C4A1;
+      --accent: #B89F70;
+      --accent-ink: #1F150D;
+      --badge-bg: #1F150D;
+      --local: #7DD3FC;
+      --cloud: #F9A8D4;
+      --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    }
+
+    html[data-theme="light"] {
+      --bg: #FAF7F2;
+      --surface: #FFFFFF;
+      --surface-2: #F5EFE6;
+      --border: #E8DFD5;
+      --text: #26160C;
+      --muted: #664E40;
+      --accent: #8C5E2D;
+      --accent-ink: #FFFFFF;
+      --badge-bg: #F5EFE6;
+      --local: #0369A1;
+      --cloud: #BE185D;
+      --shadow: 0 10px 28px rgba(38, 22, 12, 0.08);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.55;
+      padding: 28px 20px 44px;
+    }
+
+    :where(button, a):focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 3px;
+      border-radius: 8px;
+    }
+
+    .shell {
+      max-width: 1080px;
+      margin: 0 auto;
+      display: grid;
+      gap: 20px;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(1.25rem, 2.2vw, 1.7rem);
+      letter-spacing: -0.01em;
+    }
+
+    .subtitle {
+      margin: 4px 0 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn {
+      min-block-size: 38px;
+      padding: 7px 13px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.82rem;
+      font-weight: 600;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .btn:hover { border-color: var(--accent); }
+
+    .btn.is-active {
+      background: var(--accent);
+      color: var(--accent-ink);
+      border-color: var(--accent);
+    }
+
+    .board {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      box-shadow: var(--shadow);
+      display: grid;
+      gap: 16px;
+    }
+
+    .row {
+      display: grid;
+      grid-template-columns: 1fr 24px 1fr 24px 1fr;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .row-2 {
+      display: grid;
+      grid-template-columns: 1.15fr 24px 1.45fr 24px 0.85fr;
+      gap: 10px;
+      align-items: stretch;
+    }
+
+    .arrow {
+      text-align: center;
+      font-weight: 800;
+      color: var(--accent);
+      user-select: none;
+      font-size: 1.1rem;
+    }
+
+    .branches {
+      display: grid;
+      grid-template-rows: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .node {
+      text-align: left;
+      padding: 14px 16px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      cursor: pointer;
+      transition: transform 0.12s ease, border-color 0.15s ease, opacity 0.15s ease, box-shadow 0.15s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .node:hover {
+      border-color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    .node.is-selected {
+      background: var(--surface-2);
+      border-color: var(--accent);
+      box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 45%, transparent);
+    }
+
+    .node.is-dimmed { opacity: 0.35; }
+
+    .node-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .node-title {
+      font-size: 0.92rem;
+      font-weight: 700;
+    }
+
+    .pill {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--badge-bg);
+      border: 1px solid var(--border);
+      color: var(--accent);
+      white-space: nowrap;
+    }
+
+    .pill-local { color: var(--local); }
+    .pill-cloud { color: var(--cloud); }
+
+    .node-sub {
+      margin: 0;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+      background: var(--surface);
+      padding: 1px 5px;
+      border-radius: 4px;
+    }
+
+    .inspector {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 16px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+
+    .insp-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+    }
+
+    .insp-title-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .insp-title {
+      margin: 0;
+      font-size: 1rem;
+      font-weight: 700;
+    }
+
+    .insp-body {
+      margin: 0;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .insp-label {
+      display: block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    .insp-list {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 0.84rem;
+      color: var(--muted);
+      display: grid;
+      gap: 6px;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    footer a {
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    @media (max-width: 780px) {
+      .row, .row-2, .inspector { grid-template-columns: 1fr; }
+      .arrow { transform: rotate(90deg); padding: 2px 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header>
+      <div>
+        <h1>AI Automation: Autoposter</h1>
+        <p class="subtitle">Multi-platform automated publishing pipeline across YouTube, Facebook, and Instagram.</p>
+      </div>
+      <div class="controls" role="group" aria-label="Diagram controls">
+        <button type="button" class="btn is-active" data-tab="all">Full Architecture</button>
+        <button type="button" class="btn" data-tab="local">Local (YT + FB)</button>
+        <button type="button" class="btn" data-tab="cloud">Cloud (IG)</button>
+        <button type="button" class="btn" id="autoplay-btn">Auto-Tour</button>
+        <button type="button" class="btn" id="theme-btn">Light Mode</button>
+        <a href="https://www.arhamtechnologies.org/#autoposter" class="btn">Back to Site</a>
+      </div>
+    </header>
+
+    <main class="board">
+      <div class="row">
+        <button type="button" class="node" data-node="ai" data-branch="both">
+          <div class="node-head">
+            <span class="node-title">1. AI &amp; Media Layer</span>
+            <span class="pill">GenAI</span>
+          </div>
+          <p class="node-sub">Generates vertical videos, 2K covers, SEO titles, hashtags &amp; daily slots</p>
+        </button>
+
+        <div class="arrow" aria-hidden="true">&rarr;</div>
+
+        <button type="button" class="node" data-node="queues" data-branch="both">
+          <div class="node-head">
+            <span class="node-title">2. Queue State</span>
+            <span class="pill">CSV + XLSX</span>
+          </div>
+          <p class="node-sub">Local <code>queue.*</code> (YT/FB) &amp; Git-synced <code>instagram_queue.*</code></p>
+        </button>
+
+        <div class="arrow" aria-hidden="true">&rarr;</div>
+
+        <button type="button" class="node" data-node="triggers" data-branch="both">
+          <div class="node-head">
+            <span class="node-title">3. Triggers</span>
+            <span class="pill">Event-Driven</span>
+          </div>
+          <p class="node-sub">Local CLI runs or Cloudflare Worker Cron (&rarr; <code>workflow_dispatch</code>)</p>
+        </button>
+      </div>
+
+      <div class="row-2">
+        <button type="button" class="node" data-node="engine" data-branch="both">
+          <div class="node-head">
+            <span class="node-title">4. Core Engine</span>
+            <span class="pill">Python</span>
+          </div>
+          <p class="node-sub"><code>autoposter.py</code> handles OAuth refresh, ffmpeg compression &amp; cover host fallback</p>
+        </button>
+
+        <div class="arrow" aria-hidden="true">&rarr;</div>
+
+        <div class="branches">
+          <button type="button" class="node" data-node="ytfb" data-branch="local">
+            <div class="node-head">
+              <span class="node-title">5A. YouTube + Facebook APIs</span>
+              <span class="pill pill-local">Local Batch</span>
+            </div>
+            <p class="node-sub">YouTube Data v3 (<code>publishAt</code>) &amp; Meta <code>video_reels</code> (<code>SCHEDULED</code>)</p>
+          </button>
+
+          <button type="button" class="node" data-node="ig" data-branch="cloud">
+            <div class="node-head">
+              <span class="node-title">5B. GitHub Actions &rarr; IG Reels</span>
+              <span class="pill pill-cloud">Serverless</span>
+            </div>
+            <p class="node-sub">Concurrency-locked runner &rarr; <code>rupload.facebook.com</code> + <code>media_publish</code></p>
+          </button>
+        </div>
+
+        <div class="arrow" aria-hidden="true">&rarr;</div>
+
+        <button type="button" class="node" data-node="state" data-branch="both">
+          <div class="node-head">
+            <span class="node-title">6. Ledger</span>
+            <span class="pill">Idempotent</span>
+          </div>
+          <p class="node-sub"><code>posted.json</code> dedup + <code>git rm</code> cleanup</p>
+        </button>
+      </div>
+
+      <section class="inspector" aria-live="polite">
+        <div class="insp-card">
+          <div class="insp-title-row">
+            <h2 class="insp-title" id="insp-title"></h2>
+            <span class="pill" id="insp-badge"></span>
+          </div>
+          <p class="insp-body" id="insp-desc"></p>
+        </div>
+        <div class="insp-card">
+          <span class="insp-label">Section Details &amp; Safeguards</span>
+          <ul class="insp-list" id="insp-list"></ul>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <a href="https://www.arhamtechnologies.org/">Arham Technologies Ltd</a> &bull; AI Automation: Autoposter Blueprint
+    </footer>
+  </div>
+
+  <script>
+    const ORDER = ["ai", "queues", "triggers", "engine", "ytfb", "ig", "state"];
+    const NODES = {
+      ai: {
+        title: "1. AI & Media Layer",
+        badge: "Generative AI / Content Prep",
+        desc: "Generates 1080x1920 vertical videos, 2K thumbnail covers, SEO titles, descriptions, hashtags, and daily publishing slots across target brands.",
+        items: [
+          "Produces vertical H.264 video assets and 2K JPEG covers",
+          "Structures platform-tailored captions, hashtags, and keywords",
+          "Maps multi-channel schedules (5 AM, 6 PM, 8 PM, 11 PM PKT)"
+        ]
+      },
+      queues: {
+        title: "2. Queue State Synchronization",
+        badge: "CSV + XLSX Contracts",
+        desc: "Isolates local YouTube/Facebook batch queues (queue.csv / queue.xlsx) from GitHub-synced Instagram Reels (instagram_queue.csv / instagram_queue.xlsx).",
+        items: [
+          "Compares Git commit timestamps to load the newest queue file",
+          "Supports spreadsheet (.xlsx) and CSV workflows identically",
+          "Keeps local YouTube/Facebook state separate from cloud IG runs"
+        ]
+      },
+      triggers: {
+        title: "3. Dual Scheduling & Edge Cron Triggers",
+        badge: "Event-Driven",
+        desc: "Local YouTube/FB jobs execute via CLI while a Cloudflare Worker cron (UTC 1 0,13,15,18 * * * and 31 14 * * *) dispatches GitHub Actions reliably.",
+        items: [
+          "Cloudflare Worker dispatches workflow_dispatch at exact UTC/PKT windows",
+          "Eliminates GitHub scheduled cron drift and skipped runs",
+          "Uses encrypted secrets for repository and API authentication"
+        ]
+      },
+      engine: {
+        title: "4. Core Orchestrator (autoposter.py)",
+        badge: "Python Automation Engine",
+        desc: "Handles target routing, per-channel OAuth token refresh, automatic ffmpeg compression for >2 MB thumbnails, and public cover image hosting.",
+        items: [
+          "Automatically compresses >2 MB YouTube thumbnails via ffmpeg",
+          "Enforces H.264/faststart compliance for Meta video uploads",
+          "Uploads local Instagram covers to fallback HTTPS hosting when needed"
+        ]
+      },
+      ytfb: {
+        title: "5A. YouTube Data v3 & Facebook Reels APIs",
+        badge: "Local Batch + Native Scheduling",
+        desc: "Publishes scheduled YouTube Shorts (publishAt) and uploads Facebook Reels via Meta Graph API v25.0 video_reels with native SCHEDULED timestamps.",
+        items: [
+          "Multi-channel YouTube OAuth token management per brand",
+          "Resumable Meta Graph API video_reels uploads with preferred thumbnails",
+          "Verified Live Meta App compliance for public Facebook distribution"
+        ]
+      },
+      ig: {
+        title: "5B. GitHub Actions -> Instagram Reels",
+        badge: "Serverless CI/CD",
+        desc: "Concurrency-locked runner pulls latest origin/main, hosts cover thumbnails, streams MP4s to rupload.facebook.com, polls processing status, and calls media_publish.",
+        items: [
+          "Single-flight concurrency lock + post-wait origin/main reset",
+          "Executes in Asia/Karachi timezone for accurate due-slot matching",
+          "Polls container processing status before publishing live"
+        ]
+      },
+      state: {
+        title: "6. Idempotent Ledger & Media Cleanup",
+        badge: "Observability & Hygiene",
+        desc: "Writes every video_file|target record into posted.json to block duplicates, logs runs in autoposter.log, and git-removes published media files.",
+        items: [
+          "Idempotent file|target keys prevent double-posting across retries",
+          "Verifies no other unposted queue row needs the media before git rm",
+          "Commits updated posted.json and logs back to main automatically"
+        ]
+      }
+    };
+
+    let activeNode = "engine";
+    let activeTab = "all";
+    let timer = null;
+
+    function render() {
+      const n = NODES[activeNode];
+      document.getElementById("insp-title").textContent = n.title;
+      document.getElementById("insp-badge").textContent = n.badge;
+      document.getElementById("insp-desc").textContent = n.desc;
+
+      const ul = document.getElementById("insp-list");
+      ul.replaceChildren();
+      n.items.forEach((text) => {
+        const li = document.createElement("li");
+        li.textContent = text;
+        ul.appendChild(li);
+      });
+
+      document.querySelectorAll("[data-tab]").forEach((btn) => {
+        btn.classList.toggle("is-active", btn.dataset.tab === activeTab);
+      });
+
+      document.querySelectorAll("[data-node]").forEach((btn) => {
+        const branch = btn.dataset.branch;
+        const dimmed =
+          (activeTab === "local" && branch === "cloud") ||
+          (activeTab === "cloud" && branch === "local");
+        btn.classList.toggle("is-dimmed", dimmed);
+        btn.classList.toggle("is-selected", btn.dataset.node === activeNode);
+      });
+    }
+
+    document.querySelectorAll("[data-node]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        if (timer) {
+          clearInterval(timer);
+          timer = null;
+          document.getElementById("autoplay-btn").classList.remove("is-active");
+          document.getElementById("autoplay-btn").textContent = "Auto-Tour";
+        }
+        activeNode = btn.dataset.node;
+        render();
+      });
+    });
+
+    document.querySelectorAll("[data-tab]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activeTab = btn.dataset.tab;
+        render();
+      });
+    });
+
+    document.getElementById("theme-btn").addEventListener("click", (e) => {
+      const isLight = document.documentElement.getAttribute("data-theme") === "light";
+      document.documentElement.setAttribute("data-theme", isLight ? "dark" : "light");
+      e.currentTarget.textContent = isLight ? "Light Mode" : "Dark Mode";
+    });
+
+    document.getElementById("autoplay-btn").addEventListener("click", (e) => {
+      if (timer) {
+        clearInterval(timer);
+        timer = null;
+        e.currentTarget.classList.remove("is-active");
+        e.currentTarget.textContent = "Auto-Tour";
+      } else {
+        e.currentTarget.classList.add("is-active");
+        e.currentTarget.textContent = "Stop Tour";
+        let idx = ORDER.indexOf(activeNode);
+        timer = setInterval(() => {
+          idx = (idx + 1) % ORDER.length;
+          activeNode = ORDER[idx];
+          render();
+        }, 2400);
+      }
+    });
+
+    render();
+  </script>
+</body>
+</html>

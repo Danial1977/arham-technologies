@@ -69,7 +69,8 @@ export default function Footer({ onOpenDatabase }) {
             <ul className="space-y-2.5 text-xs text-[#D5C4A1]">
               <li><a href="#services" className="hover:text-white transition-colors">AI Business Solutions</a></li>
               <li><a href="#services" className="hover:text-white transition-colors">YouTube Channel Automation</a></li>
-              <li><a href="#services" className="hover:text-white transition-colors">Facebook & Social Growth</a></li>
+              <li><a href="#autoposter" className="hover:text-white transition-colors">AI Automation: Autoposter</a></li>
+              <li><a href="#services" className="hover:text-white transition-colors">Facebook &amp; Social Growth</a></li>
               <li><a href="#services" className="hover:text-white transition-colors">Autonomous AI Agents</a></li>
               <li><a href="#services" className="hover:text-white transition-colors">Corporate AI Training</a></li>
               <li><a href="#services" className="hover:text-white transition-colors">eCommerce Modernization</a></li>
